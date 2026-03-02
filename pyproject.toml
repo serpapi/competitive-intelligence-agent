@@ -1,0 +1,18 @@
+[project]
+name = "serpapi-competitive-intelligence-agent"
+version = "0.1.0"
+description = "AI Competitive Intelligence Agent using SerpApi for research and briefings"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0.0",
+    "serpapi>=0.1.5",
+    "hubspot-api-client>=12.0.0",
+    "python-dotenv>=1.0.1",
+    "urllib3>=1.26.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
